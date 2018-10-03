@@ -4,7 +4,6 @@
 | -------------  | ------------- |-------------|
 | id             | integer       | not null, primary key
 | username       | string        | not null, indexed, unique
-| img_url        | string        | not null
 | password_digest| string        | not null
 | session_token  | string        | not null, indexed, unique
 | created_at     | datetime      | not null
@@ -12,12 +11,13 @@
 
 * index on :username, unique: true
 * index on :session_token, unique: true
+* user will have an associated user image
 
-# textposts
+# posts
 | column name    |    data type  |     details |
 | -------------  | ------------- |-------------|
 | id             | integer       | not null, primary key
-| title          | string        | not null
+| title          | string        | 
 | body           | text          | not null
 | author_id      | integer       | not null, indexed, foreign key
 | created_at     | datetime      | not null
@@ -25,84 +25,7 @@
 
 * author_id references users
 * index on :author_id
-
-# imageposts
-| column name    |    data type  |     details |
-| -------------  | ------------- |-------------|
-| id             | integer       | not null, primary key
-| image_url      | string        | not null
-| body           | text          | not null
-| author_id      | integer       | not null, indexed, foreign key
-| created_at     | datetime      | not null
-| updated_at     | datetime      | not null
-
-* author_id references users
-* index on :author_id
-
-# quoteposts
-| column name    |    data type  |     details |
-| -------------  | ------------- |-------------|
-| id             | integer       | not null, primary key
-| quote          | string        | not null
-| source         | text          | not null
-| author_id      | integer       | not null, indexed, foreign key
-| created_at     | datetime      | not null
-| updated_at     | datetime      | not null
-
-* author_id references users
-* index on :author_id
-
-# linkposts
-| column name    |    data type  |     details |
-| -------------  | ------------- |-------------|
-| id             | integer       | not null, primary key
-| link           | string        | not null
-| body           | text          | not null
-| author_id      | integer       | not null, indexed, foreign key
-| created_at     | datetime      | not null
-| updated_at     | datetime      | not null
-
-* author_id references users
-* index on :author_id
-
-# chatposts
-| column name    |    data type  |     details |
-| -------------  | ------------- |-------------|
-| id             | integer       | not null, primary key
-| title          | string        | not null
-| body           | text          | not null
-| author_id      | integer       | not null, indexed, foreign key
-| created_at     | datetime      | not null
-| updated_at     | datetime      | not null
-
-* author_id references users
-* index on :author_id
-
-# musicposts
-| column name    |    data type  |     details |
-| -------------  | ------------- |-------------|
-| id             | integer       | not null, primary key
-| music_url      | string        | not null
-| body           | text          | not null
-| author_id      | integer       | not null, indexed, foreign key
-| created_at     | datetime      | not null
-| updated_at     | datetime      | not null
-
-* author_id references users
-* index on :author_id
-
-# videoposts
-| column name    |    data type  |     details |
-| -------------  | ------------- |-------------|
-| id             | integer       | not null, primary key
-| video_url      | string        | not null
-| body           | text          | not null
-| author_id      | integer       | not null, indexed, foreign key
-| created_at     | datetime      | not null
-| updated_at     | datetime      | not null
-
-* author_id references users
-* index on :author_id
+* will possibly have associated attachments
 
 # likes
 | column name    |    data type  |     details |
