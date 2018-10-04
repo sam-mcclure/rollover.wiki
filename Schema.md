@@ -15,7 +15,7 @@
 * index on :session_token, unique: true
 * user will have an associated user image
 
-## posts
+## `posts`
 | column name    |    data type  |     details |
 | -------------  | ------------- |-------------|
 | `id`           | integer       | not null, primary key
@@ -29,7 +29,7 @@
 * index on :author_id
 * will possibly have associated attachments
 
-## likes
+## `likes`
 | column name    |    data type  |     details |
 | -------------  | ------------- |-------------|
 | `id`           | integer       | not null, primary key
@@ -43,7 +43,7 @@
 * index on [:post_id, :user_id], unique: true
 * index on :user_id, unique: true
 
-## follows
+## `follows`
 | column name        |    data type  |     details |
 | -----------------  | ------------- |-------------|
 | `id`               | integer       | not null, primary key
@@ -57,7 +57,7 @@
 * index on [:followed_user_id, :user_id], unique: true
 * index on :user_id, unique: true
 
-## reblogs
+## `reblogs`
 | column name      |    data type  |     details |
 | ---------------  | ------------- |-------------|
 | `id`             | integer       | not null, primary key
