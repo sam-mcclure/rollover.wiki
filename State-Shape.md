@@ -1,0 +1,62 @@
+```js
+{
+  entities: {
+    users: {
+      1: {
+        id: 1,
+        username: 'frenchie',
+        imageUrl: "https://cdn.pixabay.com/photo/2016/06/27/14/35/french-bulldog-1482630_1280.jpg"
+        }
+    },
+    posts: {
+      1: {
+        id: 1,
+        postType: 'text'
+        title: 'first post',
+        body: 'Hey everyone, I just made my blog!'
+        authorId: 1,
+      },
+      2: {
+        id: 2,
+        post_type: image
+        title: '',
+        body: 'Me when it's cold outside'
+        authorId: 3,
+        imageUrl: 'https://cdn.pixabay.com/photo/2015/06/08/15/02/pug-801826_1280.jpg'
+      }
+    },
+    likes: {
+    	1: {
+      	id: 1,
+        userId: 1,
+        postId: 2
+      }
+    },
+    follows: {
+      1: {
+        id: 1,
+        userId: 3,
+        followedUserId: 1
+      }
+    },
+    reblogs: {
+    1: {
+        id: 1,
+        userId: 1,
+        authorId: 3,
+        postId: 2,
+        body: 'omg same'
+      }
+    }
+  },
+  ui: {
+    loading: true/false
+  },
+  errors: {
+    login: ["Incorrect username/password combination"],
+    signUp: ["Username can't be blank", "Password can't be blank",
+    "Password must be at least 6 characters", "Username already taken"],
+    postForm: ["Post body can't be blank"]
+  }
+}
+```
