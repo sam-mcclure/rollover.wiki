@@ -31,20 +31,6 @@
 * will possibly have associated attachments
 * possible post_types are text, image, quote, link, chat, audio, video
 
-## `likes`
-| column name    |    data type  |     details |
-| -------------  | ------------- |-------------|
-| `id`           | integer       | not null, primary key
-| `user_id`      | integer       | not null, indexed, foreign key
-| `post_id`      | integer       | not null, indexed, foreign key
-| `created_at`   | datetime      | not null
-| `updated_at`   | datetime      | not null
-
-* user_id references users 
-* post_id references posts
-* index on [:post_id, :user_id], unique: true
-* index on :user_id
-
 ## `follows`
 | column name        |    data type  |     details |
 | -----------------  | ------------- |-------------|
@@ -57,6 +43,20 @@
 * user_id references users 
 * followed_user_id references users
 * index on [:followed_user_id, :user_id], unique: true
+* index on :user_id
+
+## `likes`
+| column name    |    data type  |     details |
+| -------------  | ------------- |-------------|
+| `id`           | integer       | not null, primary key
+| `user_id`      | integer       | not null, indexed, foreign key
+| `post_id`      | integer       | not null, indexed, foreign key
+| `created_at`   | datetime      | not null
+| `updated_at`   | datetime      | not null
+
+* user_id references users 
+* post_id references posts
+* index on [:post_id, :user_id], unique: true
 * index on :user_id
 
 ## `reblogs`
