@@ -1,3 +1,3 @@
 # Welcome to the rollover wiki!
 
-* [Database Schema](Database Schema)
+* [Database Schema](Database-Schema)
