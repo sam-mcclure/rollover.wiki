@@ -20,7 +20,7 @@
 | `id`           | integer       | not null, primary key
 | `post_type`    | text          | not null
 | `title`        | string        | 
-| `body`         | text          | not null
+| `body`         | text          | 
 | `author_id`    | integer       | not null, indexed, foreign key
 | `created_at`   | datetime      | not null
 | `updated_at`   | datetime      | not null
@@ -65,6 +65,7 @@
 | `user_id`        | integer       | not null, indexed, foreign key
 | `author_id`      | integer       | not null, indexed, foreign key
 | `post_id`        | integer       | not null, indexed, foreign key
+| `body`           | text          |
 | `created_at`     | datetime      | not null
 | `updated_at`     | datetime      | not null
 
