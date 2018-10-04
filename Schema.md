@@ -43,7 +43,7 @@
 * user_id references users 
 * post_id references posts
 * index on [:post_id, :user_id], unique: true
-* index on :user_id, unique: true
+* index on :user_id
 
 ## `follows`
 | column name        |    data type  |     details |
@@ -57,7 +57,7 @@
 * user_id references users 
 * followed_user_id references users
 * index on [:followed_user_id, :user_id], unique: true
-* index on :user_id, unique: true
+* index on :user_id
 
 ## `reblogs`
 | column name      |    data type  |     details |
