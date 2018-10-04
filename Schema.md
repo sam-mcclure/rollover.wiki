@@ -19,6 +19,7 @@
 | column name    |    data type  |     details |
 | -------------  | ------------- |-------------|
 | `id`           | integer       | not null, primary key
+| `post_type`    | text          | not null
 | `title`        | string        | 
 | `body`         | text          | not null
 | `author_id`    | integer       | not null, indexed, foreign key
@@ -28,6 +29,7 @@
 * author_id references users
 * index on :author_id
 * will possibly have associated attachments
+* possible post_types are text, image, quote, link, chat, audio, video
 
 ## `likes`
 | column name    |    data type  |     details |
