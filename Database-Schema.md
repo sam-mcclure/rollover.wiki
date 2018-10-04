@@ -20,7 +20,7 @@
 | `id`           | integer       | not null, primary key
 | `post_type`    | text          | not null
 | `title`        | string        | 
-| `body`         | text          | 
+| `body`         | text          | not null
 | `author_id`    | integer       | not null, indexed, foreign key
 | `created_at`   | datetime      | not null
 | `updated_at`   | datetime      | not null
