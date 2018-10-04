@@ -1,3 +1,3 @@
 # Welcome to the rollover wiki!
 
-* [schema](schema)
+* [Schema](Schema)
