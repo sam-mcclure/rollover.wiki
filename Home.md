@@ -2,3 +2,4 @@
 
 * [Database Schema](Database-Schema)
 * [State Shape](State-Shape)
+* [Frontend Routes](Frontend-Routes)
