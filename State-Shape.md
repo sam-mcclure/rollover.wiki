@@ -12,7 +12,7 @@
       3: {
         id: 3,
         username: 'pug_life',
-        imageUrl: https://cdn.pixabay.com/photo/2015/03/26/09/54/pug-690566_1280.jpg
+        imageUrl: "https://cdn.pixabay.com/photo/2015/03/26/09/54/pug-690566_1280.jpg"
         }
 
     },
