@@ -8,13 +8,13 @@
         id: 1,
         username: 'frenchie',
         imageUrl: "https://cdn.pixabay.com/photo/2016/06/27/14/35/french-bulldog-1482630_1280.jpg",
-        followed_user_ids: [2, 3, 4]
+        followedUserIds: [2, 3, 4]
         }
       3: {
         id: 3,
         username: 'pug_life',
         imageUrl: "https://cdn.pixabay.com/photo/2015/03/26/09/54/pug-690566_1280.jpg"
-        followed_user_ids: [1, 2, 4]
+        followedUserIds: [1, 2, 4]
         }
 
     },
@@ -27,7 +27,8 @@
         authorId: 1,
         authorUsername: 'frenchie',
         authorImageUrl: "https://cdn.pixabay.com/photo/2016/06/27/14/35/french-bulldog-1482630_1280.jpg",
-        numb
+        numberOfLikes: 0,
+        UserHasLiked: False
       },
       2: {
         id: 2,
@@ -37,7 +38,9 @@
         postImageUrl: 'https://cdn.pixabay.com/photo/2015/06/08/15/02/pug-801826_1280.jpg'
         authorId: 3,
         authorUsername: 'pug_life',
-        authorImageUrl: "https://cdn.pixabay.com/photo/2015/03/26/09/54/pug-690566_1280.jpg"
+        authorImageUrl: "https://cdn.pixabay.com/photo/2015/03/26/09/54/pug-690566_1280.jpg",
+        numberOfLikes: 3,
+        UserHasLiked: True
       }
     },
     likes: {
