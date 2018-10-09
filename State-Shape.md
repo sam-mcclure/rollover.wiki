@@ -77,11 +77,8 @@
     loading: true/false
   },
   errors: {
-    login: ["Incorrect username/password combination"],
-    signUp: ["Username can't be blank", "Password can't be blank",
-    "Password must be at least 6 characters", "Username already taken"],
+    session: []
     postForm: ["Post body can't be blank"],
-
   }
 }
 ```
