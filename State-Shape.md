@@ -72,6 +72,9 @@
       }
     }
   },
+  session: {
+    id: 1
+  },
   ui: {
     loading: true/false
   },
@@ -79,7 +82,8 @@
     login: ["Incorrect username/password combination"],
     signUp: ["Username can't be blank", "Password can't be blank",
     "Password must be at least 6 characters", "Username already taken"],
-    postForm: ["Post body can't be blank"]
+    postForm: ["Post body can't be blank"],
+
   }
 }
 ```
