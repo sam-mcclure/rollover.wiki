@@ -22,33 +22,33 @@ Following routes, defined in `App` with render components between `NavBar` and `
       * `PostIndexItem`
 * `/posts/new/text`
   * `TextPostFormContainer`
-    * `TextPostForm`
+    * `PostForm`
 * `/posts/new/photo`
   * `PhotoPostFormContainer`
-    * `PhotoPostForm`
+    * `PostForm`
 * `/posts/new/quote`
   * `QuotePostFormContainer`
-    * `QuotePostForm`
+    * `PostForm`
 * `/posts/new/link`
   * `LinkPostFormContainer`
-    * `LinkPostForm`
+    * `PostForm`
 * `/posts/new/chat`
   * `ChatPostFormContainer`
-    * `ChatPostForm`
+    * `PostForm`
 * `/posts/new/audio`
   * `AudioPostFormContainer`
-    * `AudioPostForm`
+    * `PostForm`
 * `/posts/new/video`
   * `VideoPostFormContainer`
-    * `VideoPostForm`
+    * `PostForm`
 * `/posts/:postId/edit`
   * `EditPostFormContainer`
-    * `EditPostForm`
+    * `PostForm`
 * `/posts/:postId`
   * `PostShow`
 * `/reblog/:postId`
   * `ReblogPostFormContainer`
-    * `ReblogPostForm`
+    * `PostForm`
 * `/users/:userId`
   * `Profile`
   * `PostIndexContainer`
