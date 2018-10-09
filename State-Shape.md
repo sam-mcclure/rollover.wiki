@@ -27,7 +27,6 @@
         authorId: 1,
         authorUsername: 'frenchie',
         authorImageUrl: "https://cdn.pixabay.com/photo/2016/06/27/14/35/french-bulldog-1482630_1280.jpg",
-        numberOfLikes: 0,
         UserHasLiked: False
       },
       2: {
@@ -39,7 +38,6 @@
         authorId: 3,
         authorUsername: 'pug_life',
         authorImageUrl: "https://cdn.pixabay.com/photo/2015/03/26/09/54/pug-690566_1280.jpg",
-        numberOfLikes: 3,
         UserHasLiked: True
       }
     },
