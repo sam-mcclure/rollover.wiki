@@ -31,7 +31,7 @@
       },
       2: {
         id: 2,
-        postType: image
+        postType: 'photo'
         title: '',
         body: "Me when it's cold outside",
         postImageUrl: 'https://cdn.pixabay.com/photo/2015/06/08/15/02/pug-801826_1280.jpg'
