@@ -20,7 +20,7 @@
 ### `posts`
 
 * `GET /api/posts` - Returns relevant posts (filtered by data/params)
-* `GET /api/posts` - Returns a post
+* `GET /api/posts/:id` - Returns a post
 * `POST /api/posts` - Creates a post
 * `PATCH /api/posts/:id` - Edits a post
 * `DELETE /api/posts/:id` - Deletes a post
@@ -29,14 +29,12 @@
 
 * `POST /api/users/:id/follows` - Follow a user
 * `DELETE /api/users/:id/follows` - Unfollow a user
-* `GET /api/users/:id/follows` - Get followed users for current user
 
 
 ### `likes`
 
 * `POST /api/posts/:id/likes` - Like a post
 * `DELETE /api/posts/:id/likes` - Unlike a post
-* `GET /api/posts/:id/likes` - Get likes for current post
 
 ### `reblogs`
 
