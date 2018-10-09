@@ -8,7 +8,7 @@
         id: 1,
         username: 'frenchie',
         imageUrl: "https://cdn.pixabay.com/photo/2016/06/27/14/35/french-bulldog-1482630_1280.jpg"
-        }
+        },
       3: {
         id: 3,
         username: 'pug_life',
