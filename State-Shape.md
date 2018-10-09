@@ -1,7 +1,5 @@
 ## State Shape
 
-## State Shape
-
 ```js
 {
   entities: {
@@ -27,18 +25,19 @@
         title: 'first post',
         body: 'Hey everyone, I just made my blog!',
         authorId: 1,
-        author_username: 'frenchie',
-        author_image_url: "https://cdn.pixabay.com/photo/2016/06/27/14/35/french-bulldog-1482630_1280.jpg"
+        authorUsername: 'frenchie',
+        authorImageUrl: "https://cdn.pixabay.com/photo/2016/06/27/14/35/french-bulldog-1482630_1280.jpg",
+        numb
       },
       2: {
         id: 2,
-        post_type: image
+        postType: image
         title: '',
         body: "Me when it's cold outside",
-        post_imageUrl: 'https://cdn.pixabay.com/photo/2015/06/08/15/02/pug-801826_1280.jpg'
+        postImageUrl: 'https://cdn.pixabay.com/photo/2015/06/08/15/02/pug-801826_1280.jpg'
         authorId: 3,
-        author_username: 'pug_life',
-        author_image_url: "https://cdn.pixabay.com/photo/2015/03/26/09/54/pug-690566_1280.jpg"
+        authorUsername: 'pug_life',
+        authorImageUrl: "https://cdn.pixabay.com/photo/2015/03/26/09/54/pug-690566_1280.jpg"
       }
     },
     likes: {
