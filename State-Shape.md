@@ -1,5 +1,7 @@
 ## State Shape
 
+## State Shape
+
 ```js
 {
   entities: {
@@ -7,12 +9,14 @@
       1: {
         id: 1,
         username: 'frenchie',
-        imageUrl: "https://cdn.pixabay.com/photo/2016/06/27/14/35/french-bulldog-1482630_1280.jpg"
-        },
+        imageUrl: "https://cdn.pixabay.com/photo/2016/06/27/14/35/french-bulldog-1482630_1280.jpg",
+        followed_user_ids: [2, 3, 4]
+        }
       3: {
         id: 3,
         username: 'pug_life',
         imageUrl: "https://cdn.pixabay.com/photo/2015/03/26/09/54/pug-690566_1280.jpg"
+        followed_user_ids: [1, 2, 4]
         }
 
     },
@@ -23,14 +27,18 @@
         title: 'first post',
         body: 'Hey everyone, I just made my blog!',
         authorId: 1,
+        author_username: 'frenchie',
+        author_image_url: "https://cdn.pixabay.com/photo/2016/06/27/14/35/french-bulldog-1482630_1280.jpg"
       },
       2: {
         id: 2,
         post_type: image
         title: '',
         body: "Me when it's cold outside",
-        authorId: 3,
         post_imageUrl: 'https://cdn.pixabay.com/photo/2015/06/08/15/02/pug-801826_1280.jpg'
+        authorId: 3,
+        author_username: 'pug_life',
+        author_image_url: "https://cdn.pixabay.com/photo/2015/03/26/09/54/pug-690566_1280.jpg"
       }
     },
     likes: {
