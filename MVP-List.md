@@ -46,6 +46,7 @@ rollover, a tumblr clone, is a social media application that allows users to mak
 
 **8. BONUS User Show Page (1 day)**
 * Each user has a user page that shows all of the posts that they've made
+* On their page, users can also go to a page where they can see all of their liked posts
 * Adequate styling
 * Smooth, bug-free, navigation
 * Adequate and appropriate seeds to demonstrate the feature
