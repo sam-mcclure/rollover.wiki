@@ -8,13 +8,11 @@
         id: 1,
         username: 'frenchie',
         imageUrl: "https://cdn.pixabay.com/photo/2016/06/27/14/35/french-bulldog-1482630_1280.jpg",
-        followedUserIds: [2, 3, 4]
         }
       3: {
         id: 3,
         username: 'pug_life',
         imageUrl: "https://cdn.pixabay.com/photo/2015/03/26/09/54/pug-690566_1280.jpg"
-        followedUserIds: [1, 2, 4]
         }
 
     },
