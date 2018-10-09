@@ -63,7 +63,12 @@
         userId: 1,
         authorId: 3,
         postId: 2,
-        body: 'omg same'
+        body: 'omg same',
+        postImageUrl: 'https://cdn.pixabay.com/photo/2015/06/08/15/02/pug-801826_1280.jpg',
+        authorUsername: 'pug-life',
+        userUsername: 'frenchie',
+        numberOfLikes: 3,
+        UserHasLiked: False  
       }
     }
   },
