@@ -21,7 +21,7 @@
 | column name    |    data type  |     details |
 | -------------  | ------------- |-------------|
 | `id`           | integer       | not null, primary key
-| `post_type`    | text          | not null
+| `post_type`    | string        | not null
 | `title`        | string        | 
 | `body`         | text          |
 | `author_id`    | integer       | not null, indexed, foreign key
