@@ -7,12 +7,12 @@
       1: {
         id: 1,
         username: 'frenchie',
-        imageUrl: "https://cdn.pixabay.com/photo/2016/06/27/14/35/french-bulldog-1482630_1280.jpg",
+        imageUrl: "https://images.pexels.com/photos/160846/french-bulldog-summer-smile-joy-160846.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=350",
         }
       3: {
         id: 3,
         username: 'pug_life',
-        imageUrl: "https://cdn.pixabay.com/photo/2015/03/26/09/54/pug-690566_1280.jpg"
+        imageUrl: "https://images.pexels.com/photos/374906/pexels-photo-374906.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=350"
         }
 
     },
@@ -24,7 +24,7 @@
         body: 'Hey everyone, I just made my blog!',
         authorId: 1,
         authorUsername: 'frenchie',
-        authorImageUrl: "https://cdn.pixabay.com/photo/2016/06/27/14/35/french-bulldog-1482630_1280.jpg",
+        authorImageUrl: "https://images.pexels.com/photos/160846/french-bulldog-summer-smile-joy-160846.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=350",
         UserHasLiked: False
       },
       2: {
@@ -32,10 +32,10 @@
         postType: 'photo'
         title: '',
         body: "Me when it's cold outside",
-        postImageUrl: 'https://cdn.pixabay.com/photo/2015/06/08/15/02/pug-801826_1280.jpg'
+        postImageUrl: 'https://images.pexels.com/photos/374898/pexels-photo-374898.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=350'
         authorId: 3,
         authorUsername: 'pug_life',
-        authorImageUrl: "https://cdn.pixabay.com/photo/2015/03/26/09/54/pug-690566_1280.jpg",
+        authorImageUrl: "https://images.pexels.com/photos/374906/pexels-photo-374906.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=350",
         UserHasLiked: True
       }
     },
@@ -60,7 +60,7 @@
         authorId: 3,
         postId: 2,
         body: 'omg same',
-        postImageUrl: 'https://cdn.pixabay.com/photo/2015/06/08/15/02/pug-801826_1280.jpg',
+        postImageUrl: 'https://images.pexels.com/photos/374898/pexels-photo-374898.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=350',
         authorUsername: 'pug-life',
         userUsername: 'frenchie',
         numberOfLikes: 3,
@@ -75,7 +75,7 @@
     loading: true/false
   },
   errors: {
-    session: []
+    session: ["Invalid email or password"]
     postForm: ["Post body can't be blank"],
   }
 }
