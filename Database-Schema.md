@@ -31,7 +31,7 @@
 * author_id references users
 * index on :author_id
 * will possibly have associated attachments
-* possible post_types are text, image, quote, link, chat, audio, video
+* possible post_types are text, photo, quote, link, chat, audio, video
 
 ## `follows`
 | column name        |    data type  |     details |
