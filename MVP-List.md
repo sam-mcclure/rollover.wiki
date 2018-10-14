@@ -9,7 +9,6 @@ rollover, a tumblr clone, is a social media application that allows users to mak
 * Smooth, bug-free, navigation
 * Adequate and appropriate seeds to demonstrate the feature
 
-
 **2. Hosting on Heroku (10/10/2018)**
 
 **3. Feature 1: Making various post types (10/11/2018, 3 days)**
@@ -22,20 +21,20 @@ rollover, a tumblr clone, is a social media application that allows users to mak
 * Smooth, bug-free, navigation
 * Adequate and appropriate seeds to demonstrate the feature
 
-**4. Feature 2: Following Users (10/14/2018, 1 day)**
+**4. Feature 2: Following Users (10/14/2018, 2 days)**
 * Logged in users can follow and unfollow other users
 * Adequate styling
 * Smooth, bug-free, navigation
 * Adequate and appropriate seeds to demonstrate the feature
 
-**5. Feature 3: Post Feed (10/15/2018, 1 day)**
+**5. Feature 3: Post Feed (10/16/2018, 1 day)**
 * Logged in users can view a feed of all of the posts they've made, plus all of the posts from people they follow
 * Can access full Post CRUD from feed
 * Adequate styling
 * Smooth, bug-free, navigation
 * Adequate and appropriate seeds to demonstrate the feature
 
-**6. Feature 4: Post Likes (10/16/2018, 1 day)**
+**6. Feature 4: Post Likes (10/17/2018, 1 day)**
 * Logged in users can like and unlike posts on their feed (not including ones they made)
 * Adequate styling
 * Smooth, bug-free, navigation
