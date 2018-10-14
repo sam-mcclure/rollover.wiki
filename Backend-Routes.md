@@ -28,13 +28,13 @@
 ### `follows`
 
 * `POST /api/users/:id/follows` - Follow a user
-* `DELETE /api/users/:id/follows` - Unfollow a user
+* `DELETE /api/users/:id/follows/:id` - Unfollow a user
 
 
 ### `likes`
 
 * `POST /api/posts/:id/likes` - Like a post
-* `DELETE /api/posts/:id/likes` - Unlike a post
+* `DELETE /api/posts/:id/likes/:id` - Unlike a post
 
 ### `reblogs`
 
